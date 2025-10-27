@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DHurtadoT2.Views.vLogin"
+             Title="vLogin">
+    <ScrollView>
+    <VerticalStackLayout
+        Spacing="20"
+        Padding="20">
+        <Label 
+            Text="TAREA SEMANA 3 LOGIN"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            FontSize="25"
+            TextColor="BlanchedAlmond"
+            />
+
+        <Image Source="logosolo.png"
+               MaximumHeightRequest="200"
+               MaximumWidthRequest="200"
+               >
+            
+        </Image>
+
+        <Label Text="Username: "
+               TextColor="Black"
+               FontSize="20">
+            
+        </Label>
+
+        <Entry x:Name="txtUsername"
+               
+               Placeholder="Ingrese su Usuario"
+               PlaceholderColor="AliceBlue">
+            
+        </Entry>
+
+        <Label Text="Contraseña: "
+               TextColor="Black"
+               FontSize="20">
+            
+        </Label>
+
+        <Entry x:Name="txtContrasena"
+               Placeholder="Ingrese su Contraseña"
+               PlaceholderColor="AliceBlue">
+            
+        </Entry>
+
+        <Button x:Name="btnIngresar"
+                Clicked="btnIngresar_Clicked"
+                Text="Ingresar"
+                Margin="20"
+                >
+            
+        </Button>
+
+        <Button x:Name="btnRegistro"
+                Clicked="btnRegistro_Clicked"
+                Text="Registrar"
+                Margin="20"
+                >
+            
+        </Button>
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
